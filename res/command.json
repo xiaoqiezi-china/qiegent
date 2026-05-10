@@ -1,0 +1,7 @@
+{
+  "support_command_list": ["help","init","setting","new_session","resend"],
+  "help": "1./help 查看帮助\n2./init 重新初始化\n/setting 打开菜单页面\n/new_session 开启新会话\n/resend 重新让AI回复"
+
+
+
+}
